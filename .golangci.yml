@@ -1,0 +1,15 @@
+version: "2"
+
+linters:
+    enable:
+        - errcheck
+        - govet
+        - staticcheck
+    settings:
+        errcheck:
+            exclude-functions:
+                # CLI usage helpers — writing to stderr is best-effort.
+                - fmt.Fprintf
+                - fmt.Fprintln
+                # flag.FlagSet created with flag.ExitOnError never returns an error.
+                - (*flag.FlagSet).Parse

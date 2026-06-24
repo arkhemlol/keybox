@@ -1,0 +1,12 @@
+?   	github.com/arkhemlol/keybox/client	[no test files]
+?   	github.com/arkhemlol/keybox/cmd/keybox	[no test files]
+?   	github.com/arkhemlol/keybox/internal/agent	[no test files]
+?   	github.com/arkhemlol/keybox/internal/checkpoint	[no test files]
+PASS
+ok  	github.com/arkhemlol/keybox/internal/config	0.005s
+?   	github.com/arkhemlol/keybox/internal/crypto	[no test files]
+?   	github.com/arkhemlol/keybox/internal/keyring	[no test files]
+PASS
+ok  	github.com/arkhemlol/keybox/internal/protocol	0.016s
+?   	github.com/arkhemlol/keybox/internal/securebuf	[no test files]
+?   	github.com/arkhemlol/keybox/internal/transport	[no test files]
